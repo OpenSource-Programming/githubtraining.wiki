@@ -12,3 +12,4 @@ We will introduce two training methods:
 
 Click on below link for Discord access: https://discord.gg/aA68DT3vyg
 
+We recommend to complete both trainings with in 24 hours. 
